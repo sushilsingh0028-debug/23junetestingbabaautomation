@@ -1,0 +1,17 @@
+/.metadata/target/
+bin/
+.metadata/
+*.class
+# Eclipse
+.metadata/
+bin/
+
+# Maven
+target/
+
+# TestNG reports
+test-output/
+
+# Compiled files
+*.class
+
